@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <input type="text" id="operacao" placeholder="0" readonly required>
+        <section>
+            <button class="num" onclick="addInputNum(0);">7</button>
+            <button class="num" onclick="addInputNum(1);">8</button>
+            <button class="num" onclick="addInputNum(2);">9</button>
+            <button class="op" onclick="addInputOp(0);">/</button>
+            <button class="num" onclick="addInputNum(3);">4</button>
+            <button class="num" onclick="addInputNum(4);">5</button>
+            <button class="num" onclick="addInputNum(5);">6</button>
+            <button class="op" onclick="addInputOp(1);">*</button>
+            <button class="num" onclick="addInputNum(6);">1</button>
+            <button class="num" onclick="addInputNum(7);">2</button>
+            <button class="num" onclick="addInputNum(8);">3</button>
+            <button class="op" onclick="addInputOp(2);">-</button>
+            <button id="clear" onclick="limpar();">C</button>
+            <button class="num" onclick="addInputNum(9);">0</button>
+            <button class="op" onclick="addInputOp(3);">+</button>
+            <button id="calcular" onclick="calcular();">=</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
